@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Client/Client.csproj" Id="bb5d4547-6b75-47d4-b785-b7c061f4aaa4">
+    <BuildDependency Project="WcfServiceLibrary/WcfServiceLibrary.csproj" />
+  </Project>
+  <Project Path="Server/Server.csproj" Id="23e7e5be-9af9-4b5c-a5dc-738dad1492b2" />
+  <Project Path="WcfServiceLibrary/WcfServiceLibrary.csproj" Id="de227df5-09ce-4db0-af2d-337743c3472b" />
+</Solution>
